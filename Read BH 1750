@@ -1,0 +1,20 @@
+#include <Wire.h>
+#include <BH1750.h>
+
+BH1750 light;
+
+void setup() {
+  Serial.begin(115200);
+  Wire.begin(21, 22);
+  light.begin();
+}
+
+void loop() {
+  float lux = light.readLightLevel();
+
+  Serial.print("Light Intensity: ");
+  Serial.print(lux);
+  Serial.println(" lux");
+
+  delay(1000);
+}
