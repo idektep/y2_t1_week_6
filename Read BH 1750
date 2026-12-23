@@ -13,8 +13,8 @@ void loop() {
   float lux = light.readLightLevel();
 
   Serial.print("Light Intensity: ");
-  Serial.print(lux);
+  Serial.print(___);
   Serial.println(" lux");
 
-  delay(1000);
+  delay(____);
 }
